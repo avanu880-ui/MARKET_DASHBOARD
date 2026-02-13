@@ -1,0 +1,18 @@
+Objective of Market Dashboard
+The objective of this Market Dashboard is to analyze and visualize key market performance indicators such as sales, profit, customer segments, product categories, and regional performance.
+
+This dashboard aims to:
+
+
+1.Monitor overall sales and revenue trends
+
+2.Identify high-performing and low-performing products
+
+3.Analyze customer purchasing behavior
+
+4.Compare regional market performance
+
+> Support data-driven decision-making for business growth
+
+By transforming raw market data into interactive visual insights, the dashboard helps stakeholders quickly understand performance patterns and make strategic business decisions effectively.
+
